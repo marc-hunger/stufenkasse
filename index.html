@@ -165,7 +165,7 @@ async function loadPending() {
 }
 
 // ---------- Start / Anmeldung ----------
-let lastUid = null;
+let lastUid;
 async function boot(session, force) {
   S.user = session ? session.user : null;
   const uid = S.user ? S.user.id : null;
